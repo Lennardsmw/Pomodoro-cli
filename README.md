@@ -41,12 +41,6 @@ g++ -std=c++11 -o pomodoro Pomodoro.cpp
 ```
 > Gib `1` zum Starten, `2` für Einstellungen, `q` zum Beenden.
 
-## Projektstruktur
-
-```
-Pomodoro/
-└── Pomodoro.cpp     # Vollständiger Quellcode
-```
 
 ## Was ich gelernt / geübt habe
 
